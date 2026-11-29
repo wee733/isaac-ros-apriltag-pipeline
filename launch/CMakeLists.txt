@@ -1,0 +1,6 @@
+cmake_minimum_required(VERSION 3.16)
+project(apriltag_pipeline)
+find_package(ament_cmake REQUIRED)
+install(FILES detector.launch.py tag_config.py DESTINATION share/${PROJECT_NAME}/launch)
+install(FILES config/detector.yaml DESTINATION share/${PROJECT_NAME}/config)
+ament_package()
